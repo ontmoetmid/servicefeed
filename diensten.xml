@@ -20,65 +20,6 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 	<item>
-		<title>Zondag 13-december-2026</title>
-		<link>https://www.kerkdienstenmiddelburg.nl/kerkdienst/zondag-13-december-2026/</link>
-		
-		<dc:creator><![CDATA[Sander Goudswaard]]></dc:creator>
-		<pubDate>Thu, 05 Nov 2026 21:05:34 +0000</pubDate>
-				<guid isPermaLink="false">https://www.kerkdienstenmiddelburg.nl/?post_type=service&#038;p=1334</guid>
-
-					<description><![CDATA[]]></description>
-										<content:encoded><![CDATA[]]></content:encoded>
-					
-		
-		
-		<date>13-12-2026</date><services>                <service>
-                    <township>Nieuwe Kerkgemeente</township>
-                    <location_id>1</location_id>
-                    <location>Nieuwe Kerk</location>
-                    <time>08:45</time>
-                    <predecessor>ds. Chris Kors</predecessor>
-                    <predecessor_other></predecessor_other>
-                    <description>Morgengebed</description>
-                </service>
-                                <service>
-                    <township>Nieuwe Kerkgemeente</township>
-                    <location_id>1</location_id>
-                    <location>Nieuwe Kerk</location>
-                    <time>10:00</time>
-                    <predecessor>ds. Chris Kors</predecessor>
-                    <predecessor_other></predecessor_other>
-                    <description>3e advent</description>
-                </service>
-                                <service>
-                    <township>De Ontmoeting</township>
-                    <location_id>4</location_id>
-                    <location>Ontmoetingskerk</location>
-                    <time>09:00</time>
-                    <predecessor>Andere</predecessor>
-                    <predecessor_other>ds. E. van der Poel te Meerkerk</predecessor_other>
-                    <description></description>
-                </service>
-                                <service>
-                    <township>De Ontmoeting</township>
-                    <location_id>4</location_id>
-                    <location>Ontmoetingskerk</location>
-                    <time>11:00</time>
-                    <predecessor>Andere</predecessor>
-                    <predecessor_other>ds. E. van der Poel te Meerkerk</predecessor_other>
-                    <description></description>
-                </service>
-                                <service>
-                    <township>De Ontmoeting</township>
-                    <location_id>4</location_id>
-                    <location>Ontmoetingskerk</location>
-                    <time>18:00</time>
-                    <predecessor>ds. B.J.P. de Bruin</predecessor>
-                    <predecessor_other></predecessor_other>
-                    <description>Heilige Doop</description>
-                </service>
-                </services>	</item>
-		<item>
 		<title>Woensdag 16-december-2026</title>
 		<link>https://www.kerkdienstenmiddelburg.nl/kerkdienst/woensdag-16-december-2026/</link>
 		
